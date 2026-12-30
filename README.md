@@ -1,4 +1,4 @@
-# KPMG-Budget-vs-Actual-Financial-Analysis-Dashboard-Excel-Power-BI
+# Budget vs Actual Dashboard (KPMG-inspired case study)
 
 **Financial Planning & Analysis | Budgeting | Variance Analysis | Power BI | Microsoft Excel**
 
